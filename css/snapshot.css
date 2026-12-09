@@ -1,0 +1,30 @@
+/* Statik sürüm için ek kurallar */
+
+.snapshot-scope {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 40px;
+  margin-top: 20px;
+  padding: 14px 20px;
+  background: var(--surface, #fff);
+  border: 1px solid var(--line, #e3e7ed);
+  border-radius: 8px;
+}
+.snapshot-scope div { display: grid; gap: 2px; }
+.snapshot-scope span { color: var(--muted, #5b6577); font-size: 12.5px; }
+.snapshot-scope strong { color: var(--text, #0f1728); font-size: 14.5px; font-weight: 600; }
+
+.snapshot-scope + .portfolio-overview { margin-top: 32px; }
+
+.snapshot-chart { display: block; width: 100%; height: auto; }
+.overview-canvas-area picture { display: block; }
+
+[data-static],
+.kpi-card[data-static] { cursor: default; pointer-events: none; }
+.kpi-card[data-static]:hover { transform: none; }
+
+body[data-dashboard-page="workforce"] .violation-page-content { display: none; }
+
+@media (max-width: 640px) {
+  .snapshot-scope { gap: 10px 24px; padding: 12px 16px; }
+}
